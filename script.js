@@ -125,7 +125,7 @@ const questions = [
             "Nti ❤️",
             "Bjoujna 😂"
         ],
-        correct: 3
+        correct: 2
     },
 
     {
@@ -135,7 +135,7 @@ const questions = [
             "Dkriyat zwina 📸",
             "Lwatay9 😭"
         ],
-        correct: 3
+        correct: 1
     },
 
     {
@@ -145,7 +145,7 @@ const questions = [
             "9elbk",
             "Kolchi fik ❤️"
         ],
-        correct: 3
+        correct: 2
     }
 ];
 
